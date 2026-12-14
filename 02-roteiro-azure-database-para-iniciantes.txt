@@ -6,45 +6,235 @@ TÉRMINO: XX/XX/2027
 -------------------------------------------------------------------------------------------
 SEÇÃO 01: INTRODUÇÃO
 
+XX/0X/2027 - Aula 01: Introdução.
+
+ASSISTIDA: 14/12/2026
+EXERCÍCIO: XX/0X/2026
+REVISADA: XX/0X/2026
+
+Notas:
+
+Apresentação do perfil do Luiz Santana e do conteúdo do curso.
+
+14/12/2026 - Aula 02: Conhecendo o Consulta BD.
+
+ASSISTIDA: XX/0X/2026
+EXERCÍCIO: XX/0X/2026
+REVISADA: XX/0X/2026
+
+Notas:
+
+Apresentação do blog Consulta BD.
+
 *** FIM DA SEÇÃO 01: INTRODUÇÃO ***
 -------------------------------------------------------------------------------------------
 SEÇÃO 02: APRENDENDO CONCEITOS BÁSICOS DE CLOUD
+
+XX/0X/2027 - Aula xx: .
+
+ASSISTIDA: XX/0X/2026
+EXERCÍCIO: XX/0X/2026
+REVISADA: XX/0X/2026
+
+Notas:
+
+XX/0X/2027 - Aula xx: .
+
+ASSISTIDA: XX/0X/2026
+EXERCÍCIO: XX/0X/2026
+REVISADA: XX/0X/2026
+
+Notas:
+
 
 *** FIM DA SEÇÃO 02: APRENDENDO CONCEITOS BÁSICOS DE CLOUD ***
 -------------------------------------------------------------------------------------------
 SEÇÃO 03: CRIANDO E ACESSANDO CONTA NO AZURE
 
+XX/0X/2027 - Aula xx: .
+
+ASSISTIDA: XX/0X/2026
+EXERCÍCIO: XX/0X/2026
+REVISADA: XX/0X/2026
+
+Notas:
+
+XX/0X/2027 - Aula xx: .
+
+ASSISTIDA: XX/0X/2026
+EXERCÍCIO: XX/0X/2026
+REVISADA: XX/0X/2026
+
+Notas:
+
+
 *** FIM DA SEÇÃO 03: CRIANDO E ACESSANDO CONTA NO AZURE ***
 -------------------------------------------------------------------------------------------
 SEÇÃO 04: PRIVISIONANDO UM AZURE SQL DATABASE
+
+XX/0X/2027 - Aula xx: .
+
+ASSISTIDA: XX/0X/2026
+EXERCÍCIO: XX/0X/2026
+REVISADA: XX/0X/2026
+
+Notas:
+
+XX/0X/2027 - Aula xx: .
+
+ASSISTIDA: XX/0X/2026
+EXERCÍCIO: XX/0X/2026
+REVISADA: XX/0X/2026
+
+Notas:
+
 
 *** FIM DA SEÇÃO 04: PRIVISIONANDO UM AZURE SQL DATABASE ***
 -------------------------------------------------------------------------------------------
 SEÇÃO 05: PRIVISIONANDO UM AZURE SQL DATABASE FOR MYSQL
 
+XX/0X/2027 - Aula xx: .
+
+ASSISTIDA: XX/0X/2026
+EXERCÍCIO: XX/0X/2026
+REVISADA: XX/0X/2026
+
+Notas:
+
+XX/0X/2027 - Aula xx: .
+
+ASSISTIDA: XX/0X/2026
+EXERCÍCIO: XX/0X/2026
+REVISADA: XX/0X/2026
+
+Notas:
+
+
 *** FIM DA SEÇÃO 05: PRIVISIONANDO UM AZURE SQL DATABASE FOR MYSQL ***
 -------------------------------------------------------------------------------------------
 SEÇÃO 06: PRIVISIONANDO UM AZURE SQL DATABASE FOR MARIADB
+
+XX/0X/2027 - Aula xx: .
+
+ASSISTIDA: XX/0X/2026
+EXERCÍCIO: XX/0X/2026
+REVISADA: XX/0X/2026
+
+Notas:
+
+XX/0X/2027 - Aula xx: .
+
+ASSISTIDA: XX/0X/2026
+EXERCÍCIO: XX/0X/2026
+REVISADA: XX/0X/2026
+
+Notas:
+
 
 *** FIM DA SEÇÃO 06: PRIVISIONANDO UM AZURE SQL DATABASE FOR MARIADB ***
 -------------------------------------------------------------------------------------------
 SEÇÃO 07: PRIVISIONANDO UM AZURE SQL DATABASE FOR POSTGRESQL
 
+XX/0X/2027 - Aula xx: .
+
+ASSISTIDA: XX/0X/2026
+EXERCÍCIO: XX/0X/2026
+REVISADA: XX/0X/2026
+
+Notas:
+
+XX/0X/2027 - Aula xx: .
+
+ASSISTIDA: XX/0X/2026
+EXERCÍCIO: XX/0X/2026
+REVISADA: XX/0X/2026
+
+Notas:
+
+
 *** FIM DA SEÇÃO 07: PRIVISIONANDO UM AZURE SQL DATABASE FOR POSTGRESQL ***
 -------------------------------------------------------------------------------------------
 SEÇÃO 08: MIGRAÇÃO DE DADOS PARA NUVEM
+
+XX/0X/2027 - Aula xx: .
+
+ASSISTIDA: XX/0X/2026
+EXERCÍCIO: XX/0X/2026
+REVISADA: XX/0X/2026
+
+Notas:
+
+XX/0X/2027 - Aula xx: .
+
+ASSISTIDA: XX/0X/2026
+EXERCÍCIO: XX/0X/2026
+REVISADA: XX/0X/2026
+
+Notas:
+
 
 *** FIM DA SEÇÃO 08: MIGRAÇÃO DE DADOS PARA NUVEM ***
 -------------------------------------------------------------------------------------------
 SEÇÃO 09: TAREFAS DE UM DBA NO AZURE
 
+XX/0X/2027 - Aula xx: .
+
+ASSISTIDA: XX/0X/2026
+EXERCÍCIO: XX/0X/2026
+REVISADA: XX/0X/2026
+
+Notas:
+
+XX/0X/2027 - Aula xx: .
+
+ASSISTIDA: XX/0X/2026
+EXERCÍCIO: XX/0X/2026
+REVISADA: XX/0X/2026
+
+Notas:
+
+
 *** FIM DA SEÇÃO 09: TAREFAS DE UM DBA NO AZURE ***
 -------------------------------------------------------------------------------------------
 SEÇÃO 10: AZURE DATA FACTORY
 
+XX/0X/2027 - Aula xx: .
+
+ASSISTIDA: XX/0X/2026
+EXERCÍCIO: XX/0X/2026
+REVISADA: XX/0X/2026
+
+Notas:
+
+XX/0X/2027 - Aula xx: .
+
+ASSISTIDA: XX/0X/2026
+EXERCÍCIO: XX/0X/2026
+REVISADA: XX/0X/2026
+
+Notas:
+
+
 *** FIM DA SEÇÃO 10: AZURE DATA FACTORY ***
 -------------------------------------------------------------------------------------------
 SEÇÃO 11: ATUALIZAÇÕES E AGRADECIMENTO
+
+XX/0X/2027 - Aula xx: .
+
+ASSISTIDA: XX/0X/2026
+EXERCÍCIO: XX/0X/2026
+REVISADA: XX/0X/2026
+
+Notas:
+
+XX/0X/2027 - Aula xx: .
+
+ASSISTIDA: XX/0X/2026
+EXERCÍCIO: XX/0X/2026
+REVISADA: XX/0X/2026
+
+Notas:
+
 
 *** FIM DA SEÇÃO 11: ATUALIZAÇÕES E AGRADECIMENTO ***
 -------------------------------------------------------------------------------------------
