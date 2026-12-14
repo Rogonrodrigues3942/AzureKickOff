@@ -18,7 +18,7 @@ Apresentação do perfil do Luiz Santana e do conteúdo do curso.
 
 14/12/2026 - Aula 02: Conhecendo o Consulta BD.
 
-ASSISTIDA: XX/0X/2026
+ASSISTIDA: 14/12/2026
 EXERCÍCIO: XX/0X/2026
 REVISADA: XX/0X/2026
 
@@ -30,7 +30,7 @@ Apresentação do blog Consulta BD.
 -------------------------------------------------------------------------------------------
 SEÇÃO 02: APRENDENDO CONCEITOS BÁSICOS DE CLOUD
 
-XX/0X/2027 - Aula xx: .
+XX/0X/2027 - Aula 03: Conceitos de Cloud.
 
 ASSISTIDA: XX/0X/2026
 EXERCÍCIO: XX/0X/2026
@@ -38,13 +38,6 @@ REVISADA: XX/0X/2026
 
 Notas:
 
-XX/0X/2027 - Aula xx: .
-
-ASSISTIDA: XX/0X/2026
-EXERCÍCIO: XX/0X/2026
-REVISADA: XX/0X/2026
-
-Notas:
 
 
 *** FIM DA SEÇÃO 02: APRENDENDO CONCEITOS BÁSICOS DE CLOUD ***
