@@ -1,0 +1,51 @@
+AZURE: DATABASES PARA INCIANTES
+
+INÍCIO:  XX/XX/2027
+TÉRMINO: XX/XX/2027
+
+-------------------------------------------------------------------------------------------
+SEÇÃO 01: INTRODUÇÃO
+
+*** FIM DA SEÇÃO 01: INTRODUÇÃO ***
+-------------------------------------------------------------------------------------------
+SEÇÃO 02: APRENDENDO CONCEITOS BÁSICOS DE CLOUD
+
+*** FIM DA SEÇÃO 02: APRENDENDO CONCEITOS BÁSICOS DE CLOUD ***
+-------------------------------------------------------------------------------------------
+SEÇÃO 03: CRIANDO E ACESSANDO CONTA NO AZURE
+
+*** FIM DA SEÇÃO 03: CRIANDO E ACESSANDO CONTA NO AZURE ***
+-------------------------------------------------------------------------------------------
+SEÇÃO 04: PRIVISIONANDO UM AZURE SQL DATABASE
+
+*** FIM DA SEÇÃO 04: PRIVISIONANDO UM AZURE SQL DATABASE ***
+-------------------------------------------------------------------------------------------
+SEÇÃO 05: PRIVISIONANDO UM AZURE SQL DATABASE FOR MYSQL
+
+*** FIM DA SEÇÃO 05: PRIVISIONANDO UM AZURE SQL DATABASE FOR MYSQL ***
+-------------------------------------------------------------------------------------------
+SEÇÃO 06: PRIVISIONANDO UM AZURE SQL DATABASE FOR MARIADB
+
+*** FIM DA SEÇÃO 06: PRIVISIONANDO UM AZURE SQL DATABASE FOR MARIADB ***
+-------------------------------------------------------------------------------------------
+SEÇÃO 07: PRIVISIONANDO UM AZURE SQL DATABASE FOR POSTGRESQL
+
+*** FIM DA SEÇÃO 07: PRIVISIONANDO UM AZURE SQL DATABASE FOR POSTGRESQL ***
+-------------------------------------------------------------------------------------------
+SEÇÃO 08: MIGRAÇÃO DE DADOS PARA NUVEM
+
+*** FIM DA SEÇÃO 08: MIGRAÇÃO DE DADOS PARA NUVEM ***
+-------------------------------------------------------------------------------------------
+SEÇÃO 09: TAREFAS DE UM DBA NO AZURE
+
+*** FIM DA SEÇÃO 09: TAREFAS DE UM DBA NO AZURE ***
+-------------------------------------------------------------------------------------------
+SEÇÃO 10: AZURE DATA FACTORY
+
+*** FIM DA SEÇÃO 10: AZURE DATA FACTORY ***
+-------------------------------------------------------------------------------------------
+SEÇÃO 11: ATUALIZAÇÕES E AGRADECIMENTO
+
+*** FIM DA SEÇÃO 11: ATUALIZAÇÕES E AGRADECIMENTO ***
+-------------------------------------------------------------------------------------------
+
