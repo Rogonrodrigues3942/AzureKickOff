@@ -30,9 +30,9 @@ Apresentação do blog Consulta BD.
 -------------------------------------------------------------------------------------------
 SEÇÃO 02: APRENDENDO CONCEITOS BÁSICOS DE CLOUD
 
-XX/0X/2027 - Aula 03: Conceitos de Cloud.
+16/12/2026 - Aula 03: Conceitos de Cloud.
 
-ASSISTIDA: XX/0X/2026
+ASSISTIDA: 16/12/2026
 EXERCÍCIO: XX/0X/2026
 REVISADA: XX/0X/2026
 
@@ -44,7 +44,17 @@ Notas:
 -------------------------------------------------------------------------------------------
 SEÇÃO 03: CRIANDO E ACESSANDO CONTA NO AZURE
 
-XX/0X/2027 - Aula xx: .
+16/12/2026 - Aula 04: Azure Free Account.
+
+ASSISTIDA: 16/12/2026
+EXERCÍCIO: XX/0X/2026
+REVISADA: XX/0X/2026
+
+Notas:
+
+Explanação sobre o sistema de cobrança da MS para usar o Azure.
+
+XX/0X/2027 - Aula 05: Criando uma conta gratuíta no Azure.
 
 ASSISTIDA: XX/0X/2026
 EXERCÍCIO: XX/0X/2026
@@ -52,13 +62,23 @@ REVISADA: XX/0X/2026
 
 Notas:
 
-XX/0X/2027 - Aula xx: .
+
+XX/0X/2027 - Aula 06: Azure For Students.
 
 ASSISTIDA: XX/0X/2026
 EXERCÍCIO: XX/0X/2026
 REVISADA: XX/0X/2026
 
 Notas:
+
+XX/0X/2027 - Aula 07: Acessan do Portal Azure.
+
+ASSISTIDA: XX/0X/2026
+EXERCÍCIO: XX/0X/2026
+REVISADA: XX/0X/2026
+
+Notas:
+
 
 
 *** FIM DA SEÇÃO 03: CRIANDO E ACESSANDO CONTA NO AZURE ***
